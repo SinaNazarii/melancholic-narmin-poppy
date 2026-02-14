@@ -1,0 +1,324 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #0c0c0f;
+  color: #e8e8e8;
+  font-family: "Georgia", serif;
+  overflow-x: hidden;
+  overflow-y: auto;
+}
+
+main {
+  text-align: center;
+  max-width: 600px;
+  margin: 100px auto 120px;
+  padding: 20px;
+}
+
+/* TEXT */
+/* main {
+  text-align: center;
+  max-width: 600px;
+  padding: 20px;
+} */
+
+h1 {
+  font-weight: normal;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+p {
+  opacity: 0.85;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.signature {
+  opacity: 0.6;
+  margin-top: 40px;
+}
+
+/* POPPY */
+.poppy-container {
+  position: fixed;
+  top: 40px;
+  left: 50%;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: 1;
+}
+
+.poppy {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  animation: sway 6s ease-in-out infinite, pulse 4s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.petal {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #b11226;
+  border-radius: 50%;
+  opacity: 0.9;
+}
+
+.p1 {
+  top: 0;
+  left: 15px;
+}
+.p2 {
+  top: 15px;
+  left: 0;
+}
+.p3 {
+  top: 15px;
+  right: 0;
+}
+.p4 {
+  bottom: 0;
+  left: 15px;
+}
+
+.center {
+  position: absolute;
+  top: 28px;
+  left: 28px;
+  width: 24px;
+  height: 24px;
+  background: #1a0a0a;
+  border-radius: 50%;
+}
+.playlist {
+  margin-top: 50px;
+}
+
+.playlist-text {
+  font-size: 0.95rem;
+  opacity: 0.7;
+  margin-bottom: 15px;
+}
+
+/* OWLS IN LOVE */
+.owls {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 120px auto 80px;
+}
+
+.owl {
+  position: relative;
+  width: 80px;
+  height: 100px;
+  border-radius: 50% 50% 45% 45%;
+  animation: owl-sway 5s ease-in-out infinite;
+}
+
+/* DARK OWL */
+.owl.dark {
+  background: #2a2a2f;
+  transform: rotate(-3deg);
+}
+
+/* WHITE OWL (HER FAVORITE 🖤) */
+.owl.white {
+  background: #f2f2f2;
+  transform: rotate(3deg);
+}
+
+/* EYES */
+.owl .eye {
+  position: absolute;
+  top: 35px;
+  left: 20px;
+  width: 10px;
+  height: 10px;
+  background: #000;
+  border-radius: 50%;
+}
+
+.owl .eye.right {
+  left: 50px;
+}
+
+/* SOFT LEAN TOWARD EACH OTHER */
+@keyframes owl-sway {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(4px) rotate(1deg);
+  }
+}
+/* OWLS IN LOVE */
+
+.owls {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+  margin: 10px auto 10px;
+  align-items: flex-end;
+}
+
+/* Base Owl */
+.owl {
+  position: relative;
+  width: 80px;
+  height: 100px;
+  border-radius: 50% 50% 45% 45%;
+  animation: sway 5s ease-in-out infinite;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.owl.dark {
+  transform: rotate(-3deg) translateX(5px);
+}
+
+.owl.white {
+  transform: rotate(3deg) translateX(-5px);
+}
+
+/* Dark Owl */
+.owl.dark {
+  background: #2a2a2f;
+  transform: rotate(-3deg);
+}
+
+/* White Owl (her favorite) */
+.owl.white {
+  background: #f2f2f2;
+  transform: rotate(3deg);
+  border: 2px solid #ccc; /* slightly more like her owl */
+  box-shadow: 0 0 8px rgba(255, 255, 255, 0.2);
+}
+
+/* Beak */
+.owl .beak {
+  position: absolute;
+  top: 45px; /* move closer to eyes */
+  left: 34px; /* center under eyes */
+  width: 12px;
+  height: 12px;
+  background: #e4a200;
+  clip-path: polygon(
+    50% 100%,
+    0% 0%,
+    100% 0%
+  ); /* flipped triangle pointing down */
+}
+
+.owl.white .beak {
+  transform: rotate(6deg);
+}
+
+.owl.dark .beak {
+  transform: rotate(-6deg);
+}
+
+/* Eyes */
+.owl .eye {
+  position: absolute;
+  top: 25px;
+  left: 18px;
+  width: 12px;
+  height: 12px;
+  background: #000;
+  border-radius: 50%;
+  animation: blink 4s infinite;
+}
+
+.owl .eye.right {
+  left: 50px;
+}
+
+/* Wings */
+.owl .wing {
+  position: absolute;
+  bottom: 20px;
+  width: 20px;
+  height: 40px;
+  background: rgba(0, 0, 0, 0.2);
+  border-radius: 50%;
+  left: -10px;
+  transform-origin: top center;
+  animation: wing-flap 3s ease-in-out infinite alternate;
+}
+
+.owl.white .wing {
+  background: rgba(255, 255, 255, 0.3);
+  left: 70px;
+}
+
+/* Sway animation */
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+/* Wing flapping */
+@keyframes wing-flap {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(15deg);
+  }
+}
+
+/* Blink eyes */
+@keyframes blink {
+  0%,
+  90%,
+  100% {
+    height: 12px;
+  }
+  95% {
+    height: 2px;
+  }
+}
+
+/* Floating heart */
+.heart {
+  position: absolute;
+  top: -30px;
+  font-size: 24px;
+  color: #ff4b6e;
+  animation: float-heart 3s ease-in-out infinite;
+}
+
+@keyframes float-heart {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.8;
+  }
+  50% {
+    transform: translateY(-20px) scale(1.2);
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.8;
+  }
+}
