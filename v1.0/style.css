@@ -1,0 +1,95 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: #0c0c0f;
+  color: #e8e8e8;
+  font-family: "Georgia", serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+/* TEXT */
+main {
+  text-align: center;
+  max-width: 600px;
+  padding: 20px;
+}
+
+h1 {
+  font-weight: normal;
+  letter-spacing: 1px;
+  margin-bottom: 20px;
+}
+
+p {
+  opacity: 0.85;
+  line-height: 1.7;
+  margin-bottom: 18px;
+}
+
+.signature {
+  opacity: 0.6;
+  margin-top: 40px;
+}
+
+/* POPPY */
+.poppy-container {
+  position: absolute;
+  top: 15%;
+}
+
+.poppy {
+  position: relative;
+  width: 80px;
+  height: 80px;
+  animation: sway 6s ease-in-out infinite;
+}
+
+@keyframes sway {
+  0%,
+  100% {
+    transform: rotate(-2deg);
+  }
+  50% {
+    transform: rotate(2deg);
+  }
+}
+
+.petal {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #b11226;
+  border-radius: 50%;
+  opacity: 0.9;
+}
+
+.p1 {
+  top: 0;
+  left: 15px;
+}
+.p2 {
+  top: 15px;
+  left: 0;
+}
+.p3 {
+  top: 15px;
+  right: 0;
+}
+.p4 {
+  bottom: 0;
+  left: 15px;
+}
+
+.center {
+  position: absolute;
+  top: 28px;
+  left: 28px;
+  width: 24px;
+  height: 24px;
+  background: #1a0a0a;
+  border-radius: 50%;
+}
